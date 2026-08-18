@@ -1,0 +1,21 @@
+# Generated data (~200 MB) - rebuild with: python src/generate_data.py
+data/generated/*.csv
+
+# Local environment
+.env
+.venv/
+prodenv/
+
+# Postgres cluster / binaries if kept alongside the project
+pgdata/
+pgsql/
+pglogs/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Power BI
+*.pbix.bak
+~$*
